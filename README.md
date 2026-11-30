@@ -133,8 +133,8 @@ Awesome Visio 是精选的 Visio 与 `.vsdx` 资源清单，由 VSDX.ai（官方
 
 ### Online converters
 
-- [VSDX.ai free tools](https://vsdx.ai/tools?utm_source=awesome-visio) - ⭐ Free in-browser Visio to draw.io and Visio to PNG/SVG for `.vsdx`, no account, plus paid Mermaid, PlantUML and Excel to Visio tools.
-- [draw.io import formats](https://www.drawio.com/docs/manual/import/import-formats/) - draw.io imports `.vsdx`, `.vsd` and `.vssx` stencils, and exports VSDX (labeled beta).
+- [VSDX.ai tools](https://vsdx.ai/tools?utm_source=awesome-visio) - ⭐ Free in-browser Visio to draw.io and Visio to PNG/SVG for `.vsdx` (no account), plus PDF to Visio, Image to Visio, draw.io to Visio, Mermaid, PlantUML and Excel to Visio converters.
+- [draw.io import formats](https://www.drawio.com/docs/manual/import/import-formats/) - draw.io imports `.vsdx`, `.vsd` and `.vssx` stencils into `.drawio` diagrams (native `.vsdx` export was removed from public draw.io in v26.0.16+).
 - [SVG to Visio](https://mcmarius11.github.io/svgtovisio/) - Client-side converter from SVG or draw.io files to `.vsdx` with glued connectors, `.drawio` and `.fodg`. ([source](https://github.com/McMarius11/svgtovisio))
 - [Aspose Visio Converter](https://products.aspose.app/diagram/conversion) - Free web app that converts Visio files to PDF, images, HTML, SVG, PPTX, DRAWIO and more.
 - [GroupDocs Viewer for VSDX](https://products.groupdocs.app/viewer/vsdx) - Free online VSDX viewer and renderer.
@@ -144,9 +144,9 @@ Awesome Visio 是精选的 Visio 与 `.vsdx` 资源清单，由 VSDX.ai（官方
 
 ## Viewers and editors
 
-- [vsdx.app](https://vsdx.app?utm_source=awesome-visio) - ⭐ Native macOS app that opens, edits and saves `.vsdx` and `.vsd`, with Finder Quick Look previews. Viewing is free. 💲
+- [vsdx.app](https://vsdx.app?utm_source=awesome-visio) - ⭐ Native macOS app that opens, edits and saves `.vsdx` and `.vsd` with 11,000+ built-in shapes across 57 libraries and Finder Quick Look previews. Viewing and PDF/PNG/JPG export are free. 💲
 - [LayerBack VSDX Viewer](https://layerback.com/vsdx-viewer?utm_source=awesome-visio) - ⭐ Free online viewer that opens `.vsdx` files in the browser without Visio.
-- [draw.io](https://www.drawio.com/) - Free, open-source diagram editor for web and desktop that imports and exports Visio files. ([desktop](https://github.com/jgraph/drawio-desktop))
+- [draw.io](https://www.drawio.com/) - Free, open-source diagram editor for web and desktop that imports `.vsdx`/`.vsd` files into `.drawio` format. ([desktop](https://github.com/jgraph/drawio-desktop))
 - [LibreOffice Draw](https://www.libreoffice.org/) - Opens `.vsd`, `.vdx` and `.vsdx` through libvisio, but cannot save back to Visio formats. ([limitations](https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_import_export_limitations.html))
 - [Inkscape](https://inkscape.org/) - Vector editor that imports Visio files through libvisio.
 - [vsdview](https://github.com/yeager/vsdview) - GTK4/Adwaita viewer for `.vsdx` and `.vsd` on Linux.

@@ -131,8 +131,8 @@ Microsoft Visio 是业务和技术图表领域用了很多年的标准工具，�
 
 ### 在线转换
 
-- [VSDX.ai 免费工具](https://vsdx.ai/tools?utm_source=awesome-visio) - ⭐ 免注册、在浏览器里运行的 Visio 转 draw.io 和 Visio 转 PNG/SVG（支持 `.vsdx`），另有付费的 Mermaid、PlantUML、Excel 转 Visio 工具。
-- [draw.io 支持的导入格式](https://www.drawio.com/docs/manual/import/import-formats/) - draw.io 可导入 `.vsdx`、`.vsd` 和 `.vssx` 模具，也能导出 VSDX（标注为 Beta）。
+- [VSDX.ai 在线工具](https://vsdx.ai/zh/tools?utm_source=awesome-visio) - ⭐ 免注册在浏览器里把 `.vsdx` 免费转成 draw.io 或 PNG/SVG，同时支持 PDF 转 Visio、图片转 Visio、draw.io 转 Visio、Mermaid/PlantUML/Excel 转 Visio。
+- [draw.io 支持的导入格式](https://www.drawio.com/docs/manual/import/import-formats/) - draw.io 可导入 `.vsdx`、`.vsd` 和 `.vssx` 模具并保存为 `.drawio`（公网版自 v26.0.16 起已移除原生 `.vsdx` 导出）。
 - [SVG to Visio](https://mcmarius11.github.io/svgtovisio/) - 在浏览器本地把 SVG 或 draw.io 文件转成带粘附连接线的 `.vsdx`，也能导出 `.drawio` 和 `.fodg`。（[源码](https://github.com/McMarius11/svgtovisio)）
 - [Aspose Visio Converter](https://products.aspose.app/diagram/conversion) - 免费网页应用，把 Visio 文件转成 PDF、图片、HTML、SVG、PPTX、DRAWIO 等格式。
 - [GroupDocs Viewer for VSDX](https://products.groupdocs.app/viewer/vsdx) - 免费在线查看和渲染 VSDX。
@@ -142,9 +142,9 @@ Microsoft Visio 是业务和技术图表领域用了很多年的标准工具，�
 
 ## 查看与编辑工具
 
-- [vsdx.app](https://vsdx.app?utm_source=awesome-visio) - ⭐ 原生 macOS 应用，打开、编辑和保存 `.vsdx` 与 `.vsd`，支持访达快速查看。查看免费。💲
-- [LayerBack VSDX Viewer](https://layerback.com/vsdx-viewer?utm_source=awesome-visio) - ⭐ 免费在线查看器，不装 Visio 也能在浏览器里打开 `.vsdx`。
-- [draw.io](https://www.drawio.com/) - 免费开源的图表编辑器，有网页版和桌面版，能导入和导出 Visio 文件。（[桌面版](https://github.com/jgraph/drawio-desktop)）
+- [vsdx.app](https://vsdx.app/zh?utm_source=awesome-visio) - ⭐ 原生 macOS 应用，打开、编辑和保存 `.vsdx` 与 `.vsd`，内置 57 套共 11,000+ 形状图标库并支持访达快速查看；查看与导出 PDF/PNG/JPG 免费。💲
+- [LayerBack VSDX Viewer](https://layerback.com/zh/vsdx-viewer?utm_source=awesome-visio) - ⭐ 免费在线查看器，不装 Visio 也能在浏览器里打开 `.vsdx`。
+- [draw.io](https://www.drawio.com/) - 免费开源的图表编辑器，提供网页版和桌面版，支持导入 Visio 文件。（[桌面版](https://github.com/jgraph/drawio-desktop)）
 - [LibreOffice Draw](https://www.libreoffice.org/) - 通过 libvisio 打开 `.vsd`、`.vdx` 和 `.vsdx`，但不能存回 Visio 格式。（[导入导出限制](https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_import_export_limitations.html)）
 - [Inkscape](https://inkscape.org/) - 矢量绘图软件，通过 libvisio 导入 Visio 文件。
 - [vsdview](https://github.com/yeager/vsdview) - Linux 上基于 GTK4/Adwaita 的 `.vsdx` / `.vsd` 查看器。

@@ -133,8 +133,8 @@ Awesome Visio は、VSDX.ai（公式サイト：[vsdx.ai](https://vsdx.ai/ja)）
 
 ### オンライン変換ツール
 
-- [VSDX.ai 無料ツール](https://vsdx.ai/ja/tools?utm_source=awesome-visio) - ⭐ アカウント不要・ブラウザ完結で `.vsdx` を draw.io や PNG / SVG に無料変換でき、有料の Mermaid・PlantUML・Excel から Visio への変換ツールも備えています。
-- [draw.io import formats](https://www.drawio.com/docs/manual/import/import-formats/) - draw.io は `.vsdx`、`.vsd`、`.vssx` ステンシルのインポートに対応しており、VSDX エクスポート（ベータ表記）も可能です。
+- [VSDX.ai ツール](https://vsdx.ai/ja/tools?utm_source=awesome-visio) - ⭐ アカウント不要・ブラウザ完結で `.vsdx` を draw.io や PNG / SVG に無料変換でき、PDF・画像・draw.io・Mermaid・PlantUML・Excel から Visio（`.vsdx`）への変換ツールも備えています。
+- [draw.io import formats](https://www.drawio.com/docs/manual/import/import-formats/) - draw.io は `.vsdx`、`.vsd`、`.vssx` ステンシルのインポートに対応しています（公開版のネイティブ `.vsdx` エクスポートは v26.0.16 以降で廃止）。
 - [SVG to Visio](https://mcmarius11.github.io/svgtovisio/) - SVG や draw.io ファイルを接着コネクタ付きの `.vsdx`、`.drawio`、`.fodg` に変換するクライアントサイド変換ツールです。（[ソースコード](https://github.com/McMarius11/svgtovisio)）
 - [Aspose Visio Converter](https://products.aspose.app/diagram/conversion) - Visio ファイルを PDF、画像、HTML、SVG、PPTX、DRAWIO などに変換できる無料 Web アプリです。
 - [GroupDocs Viewer for VSDX](https://products.groupdocs.app/viewer/vsdx) - 無料のオンライン VSDX ビューアおよびレンダラーです。
@@ -144,9 +144,9 @@ Awesome Visio は、VSDX.ai（公式サイト：[vsdx.ai](https://vsdx.ai/ja)）
 
 ## ビューアとエディタ
 
-- [vsdx.app](https://vsdx.app?utm_source=awesome-visio) - ⭐ `.vsdx` と `.vsd` の閲覧・編集・保存に対応し、Finder の Quick Look プレビューも備えたネイティブ macOS アプリです。閲覧は無料です。💲
+- [vsdx.app](https://vsdx.app?utm_source=awesome-visio) - ⭐ `.vsdx` と `.vsd` の閲覧・編集・保存に対応し、57 ライブラリ・11,000 点以上の図形アイコンと Finder の Quick Look プレビューを備えたネイティブ macOS アプリです。閲覧および PDF/PNG/JPG 書き出しは無料です。💲
 - [LayerBack VSDX Viewer](https://layerback.com/ja/vsdx-viewer?utm_source=awesome-visio) - ⭐ Visio なしでブラウザ上から `.vsdx` ファイルを開ける無料オンラインビューアです。
-- [draw.io](https://www.drawio.com/) - Visio ファイルのインポート・エクスポートに対応した無料・オープンソースの Web / デスクトップ作図エディタです。（[デスクトップ版](https://github.com/jgraph/drawio-desktop)）
+- [draw.io](https://www.drawio.com/) - Visio ファイルのインポートに対応した無料・オープンソースの Web / デスクトップ作図エディタです。（[デスクトップ版](https://github.com/jgraph/drawio-desktop)）
 - [LibreOffice Draw](https://www.libreoffice.org/) - libvisio 経由で `.vsd`、`.vdx`、`.vsdx` を開けますが、Visio 形式での再保存はできません。（[制限事項](https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_import_export_limitations.html)）
 - [Inkscape](https://inkscape.org/) - libvisio 経由で Visio ファイルをインポートできるベクターエディタです。
 - [vsdview](https://github.com/yeager/vsdview) - Linux 向けの GTK4 / Adwaita 製 `.vsdx`・`.vsd` ビューアです。
